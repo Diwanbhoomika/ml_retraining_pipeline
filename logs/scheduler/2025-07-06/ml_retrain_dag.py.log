@@ -1,0 +1,458 @@
+[2025-07-06T16:59:22.849+0000] {processor.py:161} INFO - Started process (PID=55) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T16:59:22.872+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T16:59:22.893+0000] {logging_mixin.py:188} INFO - [2025-07-06T16:59:22.887+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:01:14.980+0000] {processor.py:161} INFO - Started process (PID=51) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:01:14.985+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:01:14.987+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:01:14.987+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:01:22.649+0000] {processor.py:840} INFO - DAG(s) 'ml_retrain_pipeline' retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:01:25.181+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:01:25.179+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-07-06T17:01:27.135+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:01:27.133+0000] {dag.py:3823} INFO - Setting next_dagrun for ml_retrain_pipeline to 2025-07-06 16:55:00+00:00, run_after=2025-07-06 17:00:00+00:00
+[2025-07-06T17:01:27.933+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 12.981 seconds
+[2025-07-06T17:01:59.606+0000] {processor.py:161} INFO - Started process (PID=59) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:01:59.650+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:01:59.686+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:01:59.672+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:02:00.166+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:01:59.974+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:02:00.202+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:02:01.144+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 1.856 seconds
+[2025-07-06T17:05:48.667+0000] {processor.py:161} INFO - Started process (PID=63) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:05:48.675+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:05:48.677+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:05:48.676+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:05:48.752+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:05:48.737+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:05:48.756+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:05:48.972+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.321 seconds
+[2025-07-06T17:06:19.767+0000] {processor.py:161} INFO - Started process (PID=67) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:06:19.774+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:06:19.783+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:06:19.778+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:06:19.865+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:06:19.847+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:06:19.869+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:06:20.047+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.309 seconds
+[2025-07-06T17:06:51.586+0000] {processor.py:161} INFO - Started process (PID=72) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:06:51.594+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:06:51.599+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:06:51.597+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:06:51.707+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:06:51.672+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:06:51.721+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:06:51.854+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.282 seconds
+[2025-07-06T17:07:22.664+0000] {processor.py:161} INFO - Started process (PID=73) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:07:22.668+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:07:22.671+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:07:22.670+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:07:22.757+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:07:22.736+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:07:22.766+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:07:23.103+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.449 seconds
+[2025-07-06T17:07:54.521+0000] {processor.py:161} INFO - Started process (PID=74) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:07:54.537+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:07:54.541+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:07:54.539+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:07:54.607+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:07:54.598+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:07:54.611+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:07:54.784+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.270 seconds
+[2025-07-06T17:08:25.525+0000] {processor.py:161} INFO - Started process (PID=75) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:08:25.544+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:08:25.555+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:08:25.554+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:08:25.684+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:08:25.638+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:08:25.690+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:08:25.936+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.435 seconds
+[2025-07-06T17:08:57.375+0000] {processor.py:161} INFO - Started process (PID=76) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:08:57.388+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:08:57.401+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:08:57.395+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:08:57.486+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:08:57.471+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:08:57.494+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:08:57.632+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.269 seconds
+[2025-07-06T17:09:28.400+0000] {processor.py:161} INFO - Started process (PID=77) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:09:28.404+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:09:28.406+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:09:28.406+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:09:28.461+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:09:28.452+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:09:28.465+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:09:28.561+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.173 seconds
+[2025-07-06T17:10:00.079+0000] {processor.py:161} INFO - Started process (PID=78) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:10:00.084+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:10:00.087+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:10:00.086+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:10:00.167+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:10:00.147+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:10:00.170+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:10:00.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.255 seconds
+[2025-07-06T17:10:30.544+0000] {processor.py:161} INFO - Started process (PID=79) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:10:30.547+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:10:30.549+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:10:30.548+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:10:30.593+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:10:30.580+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:10:30.595+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:10:30.670+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.133 seconds
+[2025-07-06T17:11:01.594+0000] {processor.py:161} INFO - Started process (PID=80) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:11:01.602+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:11:01.605+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:11:01.605+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:11:01.666+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:11:01.653+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:11:01.669+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:11:01.891+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.319 seconds
+[2025-07-06T17:11:34.676+0000] {processor.py:161} INFO - Started process (PID=81) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:11:34.683+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:11:34.690+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:11:34.689+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:11:34.818+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:11:34.798+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:11:34.837+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:11:35.050+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.389 seconds
+[2025-07-06T17:12:07.049+0000] {processor.py:161} INFO - Started process (PID=82) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:12:07.063+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:12:07.074+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:12:07.072+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:12:07.225+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:12:07.205+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:12:07.263+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:12:07.524+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.539 seconds
+[2025-07-06T17:12:39.067+0000] {processor.py:161} INFO - Started process (PID=96) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:12:39.077+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:12:39.086+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:12:39.085+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:12:39.178+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:12:39.160+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:12:39.182+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:12:39.478+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.426 seconds
+[2025-07-06T17:13:11.399+0000] {processor.py:161} INFO - Started process (PID=98) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:13:11.408+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:13:11.411+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:13:11.410+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:13:11.537+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:13:11.520+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:13:11.544+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:13:11.836+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.453 seconds
+[2025-07-06T17:13:42.216+0000] {processor.py:161} INFO - Started process (PID=99) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:13:42.246+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:13:42.256+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:13:42.255+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:13:42.331+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:13:42.317+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:13:42.335+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:13:42.498+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.322 seconds
+[2025-07-06T17:14:13.019+0000] {processor.py:161} INFO - Started process (PID=100) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:14:13.072+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:14:13.076+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:14:13.075+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:14:13.184+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:14:13.169+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:14:13.207+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:14:13.454+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.451 seconds
+[2025-07-06T17:14:44.997+0000] {processor.py:161} INFO - Started process (PID=114) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:14:45.010+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:14:45.026+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:14:45.023+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:14:45.378+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:14:45.302+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:14:45.429+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:14:46.133+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 1.160 seconds
+[2025-07-06T17:15:17.049+0000] {processor.py:161} INFO - Started process (PID=115) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:15:17.056+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:15:17.073+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:15:17.059+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:15:17.276+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:15:17.226+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:15:17.287+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:15:17.474+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.441 seconds
+[2025-07-06T17:15:48.254+0000] {processor.py:161} INFO - Started process (PID=116) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:15:48.256+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:15:48.259+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:15:48.258+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:15:48.296+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:15:48.288+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:15:48.299+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:15:48.384+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.148 seconds
+[2025-07-06T17:16:19.222+0000] {processor.py:161} INFO - Started process (PID=117) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:16:19.225+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:16:19.240+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:16:19.227+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:16:19.285+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:16:19.279+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:16:19.289+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:16:19.412+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.197 seconds
+[2025-07-06T17:16:51.189+0000] {processor.py:161} INFO - Started process (PID=118) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:16:51.192+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:16:51.198+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:16:51.197+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:16:51.365+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:16:51.339+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:16:51.382+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:16:51.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.468 seconds
+[2025-07-06T17:17:23.366+0000] {processor.py:161} INFO - Started process (PID=119) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:17:23.370+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:17:23.374+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:17:23.372+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:17:23.451+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:17:23.429+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:17:23.455+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:17:23.661+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.310 seconds
+[2025-07-06T17:17:54.157+0000] {processor.py:161} INFO - Started process (PID=120) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:17:54.168+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:17:54.172+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:17:54.170+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:17:54.260+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:17:54.252+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:17:54.280+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:17:54.440+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.295 seconds
+[2025-07-06T17:18:30.997+0000] {processor.py:161} INFO - Started process (PID=121) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:18:31.408+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:18:31.656+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:18:31.639+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:18:33.734+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:18:33.299+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:18:33.923+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:18:35.605+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 4.835 seconds
+[2025-07-06T17:19:06.562+0000] {processor.py:161} INFO - Started process (PID=122) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:19:06.572+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:19:06.590+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:19:06.577+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:19:06.767+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:19:06.729+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:19:06.778+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:19:07.179+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.647 seconds
+[2025-07-06T17:19:37.742+0000] {processor.py:161} INFO - Started process (PID=123) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:19:37.746+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:19:37.760+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:19:37.748+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:19:37.897+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:19:37.888+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:19:37.909+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:19:38.020+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.291 seconds
+[2025-07-06T17:20:08.463+0000] {processor.py:161} INFO - Started process (PID=124) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:20:08.477+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:20:08.486+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:20:08.485+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:20:08.569+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:20:08.553+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:20:08.579+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:20:08.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.335 seconds
+[2025-07-06T17:20:38.929+0000] {processor.py:161} INFO - Started process (PID=125) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:20:38.933+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:20:38.937+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:20:38.936+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:20:38.979+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:20:38.971+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:20:38.982+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:20:39.099+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.178 seconds
+[2025-07-06T17:21:09.754+0000] {processor.py:161} INFO - Started process (PID=126) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:21:09.756+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:21:09.758+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:21:09.758+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:21:09.827+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:21:09.786+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:21:09.830+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:21:09.907+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.160 seconds
+[2025-07-06T17:21:40.085+0000] {processor.py:161} INFO - Started process (PID=127) to work on /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:21:40.089+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/ml_retrain_dag.py for tasks to queue
+[2025-07-06T17:21:40.104+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:21:40.102+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:21:40.442+0000] {logging_mixin.py:188} INFO - [2025-07-06T17:21:40.422+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/ml_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/ml_retrain_dag.py", line 9, in <module>
+    from train_model import train_model
+ModuleNotFoundError: No module named 'train_model'
+[2025-07-06T17:21:40.494+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/ml_retrain_dag.py
+[2025-07-06T17:21:40.865+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/ml_retrain_dag.py took 0.798 seconds

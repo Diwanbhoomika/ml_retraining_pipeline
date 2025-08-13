@@ -1,0 +1,9 @@
+apache-airflow
+pandas
+scikit-learn
+joblib
+matplotlib
+scikit-learn
+requests 
+watchdog
+psycopg2-binary

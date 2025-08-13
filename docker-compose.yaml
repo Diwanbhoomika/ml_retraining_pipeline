@@ -1,0 +1,81 @@
+version: '3'
+
+services:
+  postgres:
+    image: postgres:13
+    container_name: postgres
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: ml_data
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - airflow_net
+
+  airflow:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: airflow
+    restart: always
+    environment:
+      - AIRFLOW__CORE__EXECUTOR=SequentialExecutor
+      - AIRFLOW__CORE__DAGS_FOLDER=/opt/airflow/dags
+      - AIRFLOW__DATABASE__SQL_ALCHEMY_CONN=sqlite:////opt/airflow/airflow.db
+    volumes:
+      - .:/opt/airflow 
+      - ./dags:/opt/airflow/dags
+      - ./scripts:/opt/airflow/scripts 
+      - ./data:/opt/airflow/data
+      - ./model:/opt/airflow/model
+    ports:
+      - "8081:8080"
+    depends_on:
+      - postgres
+    networks:
+      - airflow_net
+    command: >
+      bash -c "
+        airflow db init &&
+        airflow users create --username admin --password admin --firstname Bhoomika --lastname Diwan --role Admin --email admin@example.com &&
+        airflow scheduler &
+        airflow webserver
+      "
+
+  superset:
+    build:
+      context: .
+      dockerfile: Dockerfile.superset
+    container_name: superset
+    restart: always
+    environment:
+      - SUPERSET_LOAD_EXAMPLES=no
+      - SUPERSET_SECRET_KEY=supersecret
+      - FLASK_APP=superset
+    volumes:
+      - superset_home:/app/superset_home
+    depends_on:
+      - postgres
+    ports:
+      - "8088:8088"
+    networks:
+      - airflow_net
+    command: >
+      /bin/sh -c "
+        superset db upgrade &&
+        superset fab create-admin --username admin --firstname Bhoomika --lastname Diwan --email admin@superset.com --password admin &&
+        superset init &&
+        superset run -h 0.0.0.0 -p 8088
+      "
+
+
+volumes:
+  pg_data:
+  superset_home:
+
+networks:
+  airflow_net:
+    driver: bridge
