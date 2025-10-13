@@ -53,7 +53,7 @@ ml_retraining_pipeline/
    ```bash
    git clone https://github.com/<your-username>/ml-retraining-pipeline.git
    cd ml-retraining-pipeline
-  ```
+   ```
 
 2. **Create a virtual environment**
 
