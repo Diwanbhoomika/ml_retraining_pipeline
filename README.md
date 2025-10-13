@@ -1,12 +1,10 @@
-```markdown
-# 🧠 ML Retraining Pipeline
+#  ML Retraining Pipeline
 
 A modular and automated **Machine Learning Retraining Pipeline** designed to streamline model updates, performance evaluation, and deployment readiness.  
 This project demonstrates how to **detect data drift, retrain models automatically, and log evaluation metrics** — making it ideal for continuous learning systems in production.
 
----
 
-## 🚀 Key Features
+##  Key Features
 
 - **Automated Data Loading & Preprocessing**  
   Handles missing values, encoding, scaling, and data splits with version control.
@@ -23,9 +21,9 @@ This project demonstrates how to **detect data drift, retrain models automatical
 - **Pipeline Modularity**  
   Each component — data ingestion, feature engineering, model training, and evaluation — is encapsulated and reusable.
 
----
 
-## 🧩 Project Structure
+
+##  Project Structure
 
 ```
 
@@ -47,9 +45,9 @@ ml_retraining_pipeline/
 
 ````
 
----
 
-## ⚙️ Installation & Setup
+
+##  Installation & Setup
 
 1. **Clone the repository**
    ```bash
@@ -71,9 +69,8 @@ ml_retraining_pipeline/
    pip install -r requirements.txt
    ```
 
----
 
-## ▶️ Running the Pipeline
+##  Running the Pipeline
 
 Run the end-to-end retraining pipeline:
 
@@ -89,9 +86,9 @@ python src/model_trainer.py
 python src/evaluator.py
 ```
 
----
 
-## 📊 Example Workflow
+
+##  Example Workflow
 
 1. **Load new data** (from updated datasets)
 2. **Check drift** — if distribution shifts beyond threshold
@@ -99,9 +96,9 @@ python src/evaluator.py
 4. **Evaluate and compare** new vs old performance
 5. **Save and version** the best performing model
 
----
 
-## 🧮 Example Metrics Logged
+
+## Example Metrics Logged
 
 | Metric    | Previous | New  | Change |
 | :-------- | :------- | :--- | :----- |
@@ -110,9 +107,9 @@ python src/evaluator.py
 | Precision | 0.88     | 0.93 | +5.7%  |
 | Recall    | 0.82     | 0.88 | +7.3%  |
 
----
 
-## 🧰 Tech Stack
+
+## Tech Stack
 
 * **Python 3.10+**
 * **scikit-learn**
@@ -121,9 +118,9 @@ python src/evaluator.py
 * **joblib / pickle**
 * **json / yaml for configs**
 
----
 
-## 📁 Logging & Versioning
+
+## Logging & Versioning
 
 All retraining runs are automatically logged:
 
@@ -131,16 +128,6 @@ All retraining runs are automatically logged:
 * Performance metrics saved under `/results/`
 * Model binaries stored under `/models/`
 
----
-
-## 🌟 Future Enhancements
-
-* Integrate with MLflow or DVC for experiment tracking
-* Add CI/CD with GitHub Actions
-* Integrate model registry & automated deployment triggers
 
 
 
-
-Would you like me to generate a **shorter LinkedIn-optimized project summary (2–3 lines)** that you can paste just above your GitHub link in your LinkedIn post?
-```
